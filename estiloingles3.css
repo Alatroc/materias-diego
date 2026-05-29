@@ -1,0 +1,63 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("imagenes-logos/ingles3.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header{
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo{
+    width: 90px;
+}
+
+nav{
+    background-color: #008000;
+    padding: 10px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    background-color: #00a000;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+main{
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+section{
+    background: rgba(255,255,255,0.85);
+    padding: 15px;
+    border-left: 6px solid #006400;
+    border-radius: 8px;
+}
+
+footer{
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

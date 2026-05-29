@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("imagenes-logos/paginas web.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header{
+    background-color: #0400ff;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 20px;
+}
+
+.logo{
+    width: 90px;
+}
+
+nav{
+    background-color: #000000;
+    padding: 10px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: #2913a8;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+main{
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+section{
+    background: rgba(255, 255, 255, 0.8);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 6px solid #000000;
+    border-radius: 8px;
+}
+
+footer{
+    background-color: #6d28d9;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

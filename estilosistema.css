@@ -1,0 +1,66 @@
+body{
+    background: linear-gradient(to right,#001d3d,#003566,#ffc300);
+    color:white;
+    font-family:'Trebuchet MS', sans-serif;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#000814;
+    text-align:center;
+    padding:35px;
+}
+
+.logo{
+    width:90px;
+}
+
+nav{
+    background:#003566;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd60a;
+}
+
+main{
+    width:80%;
+    margin:40px auto;
+}
+
+section{
+    background:rgba(0,0,0,0.4);
+    padding:30px;
+    border-radius:18px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+a{
+    color:#ffd60a;
+    text-decoration:none;
+}
+
+a:hover{
+    color:white;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:15px 0;
+}
